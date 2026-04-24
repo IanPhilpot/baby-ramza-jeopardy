@@ -1,0 +1,254 @@
+{
+  "categories": [
+    {
+      "title": "General Baby Facts",
+      "tiles": [
+        {
+          "id": "general-baby-facts-100",
+          "value": 100,
+          "question": "How many diapers does the average infant use per day?",
+          "answer": "8–10",
+          "shortcutKey": "Q",
+          "rowOrder": 1,
+          "categoryOrder": 1
+        },
+        {
+          "id": "general-baby-facts-200",
+          "value": 200,
+          "question": "What is the size of baby's stomach at birth?",
+          "answer": "1-1.5tsp (5-7mL)",
+          "shortcutKey": "Y",
+          "rowOrder": 2,
+          "categoryOrder": 1
+        },
+        {
+          "id": "general-baby-facts-300",
+          "value": 300,
+          "question": "Where is it common for babies to take naps outdoors in cold weather?",
+          "answer": "Nordic countries",
+          "shortcutKey": "A",
+          "rowOrder": 3,
+          "categoryOrder": 1
+        },
+        {
+          "id": "general-baby-facts-400",
+          "value": 400,
+          "question": "This is the only body part that babies are technically born without; it is made of cartilage and doesn't fully harden into bone until around age 3–5.",
+          "answer": "Kneecaps",
+          "shortcutKey": "H",
+          "rowOrder": 4,
+          "categoryOrder": 1
+        },
+        {
+          "id": "general-baby-facts-500",
+          "value": 500,
+          "question": "A newborn's head is approximately this proportion of its total body length at birth.",
+          "answer": "One quarter",
+          "shortcutKey": "X",
+          "rowOrder": 5,
+          "categoryOrder": 1
+        }
+      ]
+    },
+    {
+      "title": "Mom to Be",
+      "tiles": [
+        {
+          "id": "mom-to-be-100",
+          "value": 100,
+          "question": "Elise was born in what city and state?",
+          "answer": "Canton, OH",
+          "shortcutKey": "W",
+          "rowOrder": 1,
+          "categoryOrder": 2
+        },
+        {
+          "id": "mom-to-be-200",
+          "value": 200,
+          "question": "Elise's favorite childhood TV show was what?",
+          "answer": "Blue's Clues\n(Bear in the Big Blue House acceptable)",
+          "shortcutKey": "U",
+          "rowOrder": 2,
+          "categoryOrder": 2
+        },
+        {
+          "id": "mom-to-be-300",
+          "value": 300,
+          "question": "Name a childhood nickname for Elise.",
+          "answer": "Goosey, Ralph, Leeser Bell",
+          "shortcutKey": "S",
+          "rowOrder": 3,
+          "categoryOrder": 2
+        },
+        {
+          "id": "mom-to-be-400",
+          "value": 400,
+          "question": "Name one of Elise's two childhood blankets?",
+          "answer": "Pinky & Ready",
+          "shortcutKey": "J",
+          "rowOrder": 4,
+          "categoryOrder": 2
+        },
+        {
+          "id": "mom-to-be-500",
+          "value": 500,
+          "question": "Name Elise's first career aspiration.",
+          "answer": "Veterinarian or figure skater",
+          "shortcutKey": "C",
+          "rowOrder": 5,
+          "categoryOrder": 2
+        }
+      ]
+    },
+    {
+      "title": "Dad to Be",
+      "tiles": [
+        {
+          "id": "dad-to-be-100",
+          "value": 100,
+          "question": "Merrick was born in what city and state?",
+          "answer": "Hoffman Estates, IL",
+          "shortcutKey": "E",
+          "rowOrder": 1,
+          "categoryOrder": 3
+        },
+        {
+          "id": "dad-to-be-200",
+          "value": 200,
+          "question": "Merrick's favorite childhood TV show was what?",
+          "answer": "Blue's Clues",
+          "shortcutKey": "I",
+          "rowOrder": 2,
+          "categoryOrder": 3
+        },
+        {
+          "id": "dad-to-be-300",
+          "value": 300,
+          "question": "Name a childhood nickname for Merrick.",
+          "answer": "Merkick",
+          "shortcutKey": "D",
+          "rowOrder": 3,
+          "categoryOrder": 3
+        },
+        {
+          "id": "dad-to-be-400",
+          "value": 400,
+          "question": "What was Merrick's first word?",
+          "answer": "Ball",
+          "shortcutKey": "K",
+          "rowOrder": 4,
+          "categoryOrder": 3
+        },
+        {
+          "id": "dad-to-be-500",
+          "value": 500,
+          "question": "Name Merrick's first career aspiration.",
+          "answer": "Artist/entertainer",
+          "shortcutKey": "V",
+          "rowOrder": 5,
+          "categoryOrder": 3
+        }
+      ]
+    },
+    {
+      "title": "Famous Babies",
+      "tiles": [
+        {
+          "id": "famous-babies-100",
+          "value": 100,
+          "question": "Name the sisters who played the youngest child on Full House.",
+          "answer": "Mary-Kate & Ashley Olsen",
+          "shortcutKey": "R",
+          "rowOrder": 1,
+          "categoryOrder": 4
+        },
+        {
+          "id": "famous-babies-200",
+          "value": 200,
+          "question": "What is Daniel Tiger's little sister's name?",
+          "answer": "Margaret",
+          "shortcutKey": "O",
+          "rowOrder": 2,
+          "categoryOrder": 4
+        },
+        {
+          "id": "famous-babies-300",
+          "value": 300,
+          "question": "What was Jim and Pam's daughter's name on The Office?",
+          "answer": "Cece\n(Peepa acceptable)",
+          "shortcutKey": "F",
+          "rowOrder": 3,
+          "categoryOrder": 4
+        },
+        {
+          "id": "famous-babies-400",
+          "value": 400,
+          "question": "What movie from 1994 Arnold Schwarzenegger as the world's first pregnant man.",
+          "answer": "Junior",
+          "shortcutKey": "L",
+          "rowOrder": 4,
+          "categoryOrder": 4
+        },
+        {
+          "id": "famous-babies-500",
+          "value": 500,
+          "question": "Name the twins raised by wolves who would eventually found Rome.",
+          "answer": "Romulus & Remus",
+          "shortcutKey": "B",
+          "rowOrder": 5,
+          "categoryOrder": 4
+        }
+      ]
+    },
+    {
+      "title": "Nursey Rhymes",
+      "tiles": [
+        {
+          "id": "nursey-rhymes-100",
+          "value": 100,
+          "question": "Name the egg who had a great fall.",
+          "answer": "Humpty Dumpty",
+          "shortcutKey": "T",
+          "rowOrder": 1,
+          "categoryOrder": 5
+        },
+        {
+          "id": "nursey-rhymes-200",
+          "value": 200,
+          "question": "What did Miss Muffet sit on?",
+          "answer": "Tuffet",
+          "shortcutKey": "P",
+          "rowOrder": 2,
+          "categoryOrder": 5
+        },
+        {
+          "id": "nursey-rhymes-300",
+          "value": 300,
+          "question": "What was the itsy bitsy spider climbing?",
+          "answer": "Water spout",
+          "shortcutKey": "G",
+          "rowOrder": 3,
+          "categoryOrder": 5
+        },
+        {
+          "id": "nursey-rhymes-400",
+          "value": 400,
+          "question": "What kind of pie was little Jack Horner eating?",
+          "answer": "Christmas pie\n(Plum pie acceptable)",
+          "shortcutKey": "Z",
+          "rowOrder": 4,
+          "categoryOrder": 5
+        },
+        {
+          "id": "nursey-rhymes-500",
+          "value": 500,
+          "question": "The nursery rhyme, 'One, Two, Buckle my Shoe', is a great way to learn to count to ten. What rhyme is used for the number 10?",
+          "answer": "A big fat hen",
+          "shortcutKey": "N",
+          "rowOrder": 5,
+          "categoryOrder": 5
+        }
+      ]
+    }
+  ]
+}
